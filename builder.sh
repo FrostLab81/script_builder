@@ -35,4 +35,4 @@ repo init -u https://github.com/DotOS/manifest.git -b dot11 --depth=1
 git clone https://github.com/FrostLab81/local_manifest.git -b main .repo/local_manifests
 
 # sync
-repo sync -c --no-clone-bundle --optimized-fetch --prune --force-sync -j8
+repo sync -c --no-clone-bundle --optimized-fetch --prune --force-sync -j30
